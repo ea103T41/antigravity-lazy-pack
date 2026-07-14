@@ -9,6 +9,7 @@ description: 一次安裝所有 AntiGravity 懶人包技能。說「全部安裝
 
 1. **01-github** — 連接 GitHub
 2. **02-notion** — 連接 Notion
+3. **03-obsidian** — 連接 Obsidian
 
 每完成一個報告進度，最終回報總表。
 已安裝的工具自動跳過。

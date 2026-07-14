@@ -4,7 +4,7 @@
 
 ## 目前檔案
 
-- `09-AntiGravity專屬懶人包.md`：主懶人包，整理 GitHub 與 Notion 連接流程及專屬 Skill。
+- `09-AntiGravity專屬懶人包.md`：主懶人包，整理 GitHub、Notion 與 Obsidian 連接流程及專屬 Skill。
 - `.gitignore`：排除本機設定、生成圖片、測試 app、API key 與暫存資料。
 
 ## 使用方式
@@ -24,7 +24,7 @@ AI 會自動讀取 `SKILL.md`（安裝入口），列出可用的技能，問你
 
 1. 開啟 `09-AntiGravity專屬懶人包.md`
 2. 把文件內容交給 Anti-Gravity 或 AI 編碼助理
-3. 依序完成環境檢查、GitHub 登入與 Notion MCP 設定
+3. 依序完成環境檢查、GitHub 登入、Notion MCP 設定與 Obsidian MCP 設定
 
 ## 安全原則
 

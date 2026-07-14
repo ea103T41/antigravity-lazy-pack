@@ -13,6 +13,7 @@ description: AntiGravity 懶人包 — 服務連接與工作流程設定。說�
 |------|-----------|------|
 | 01 | `01-github` | 連接 GitHub CLI |
 | 02 | `02-notion` | 連接 Notion MCP |
+| 03 | `03-obsidian` | 連接 Obsidian MCP (MCPVault) |
 | 00 | `00-install-all` | 一次安裝全部 |
 
 ## 步驟二：讓使用者選擇
